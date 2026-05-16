@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pizzería Roja — Tienda de Pizzas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container top">
+            <div class="brand">
+                <div class="logo" aria-hidden>PR</div>
+                <div>
+                    <h1 class="site-title">Pizzería Roja</h1>
+                    <p class="tag">Sabor auténtico — entrega rápida</p>
+                </div>
+            </div>
+            <nav aria-label="Principal">
+                <a href="#catalog">Catálogo</a>
+                <a href="#contact">Contacto</a>
+                <button class="cart-btn" id="cartBtn" aria-label="Ver carrito">
+                    Carrito
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-left">
+                <h2>Las mejores pizzas de la ciudad</h2>
+                <p>Ingredientes frescos, masa madre, y recetas propias. Explora nuestro amplio menú y arma tu pedido en segundos.</p>
+                <div class="search">
+                    <input id="search" placeholder="Buscar pizza por nombre..." aria-label="Buscar pizzas" />
+                    <button class="filter-btn" data-filter="all">Todas</button>
+                    <button class="filter-btn" data-filter="clasicas">Clásicas</button>
+                    <button class="filter-btn" data-filter="especiales">Especiales</button>
+                    <button class="filter-btn" data-filter="vegetarianas">Vegetarianas</button>
+                </div>
+                <div style="margin-top:10px"><a class="filter-btn" href="#catalog">Explorar catálogo</a></div>
+            </div>
+            <div style="margin-left:auto">
+                <img src="https://i.pinimg.com/736x/3e/f6/70/3ef6706c547372b9c593e8c600e70c9a.jpg" alt="Pizza" style="width:260px; border-radius:12px; box-shadow:var(--card-shadow)"/>
+            </div>
+        </section>
+
+        <section id="catalog">
+            <h2 style="color:var(--red); margin-top:22px">Catálogo de Pizzas</h2>
+            <div class="catalog" id="catalogGrid">
+                <!-- Pizzas: amplia variedad -->
+                <!-- Repetir entradas con distintos nombres y descripciones -->
+
+                <div class="pizza" data-tags="clasicas" data-base-price="8.5">
+                    <img src="https://www.annarecetasfaciles.com/files/pizza-margarita-1-scaled.jpg" alt="Margarita"/>
+                    <div class="info">
+                        <h3>Margarita</h3>
+                        <p>Salsa de tomate, mozzarella fresca, albahaca y aceite de oliva.</p>
+                        <div class="badges"><div class="badge">Clásica</div><div class="rating">★★★★★</div></div>
+                        <div class="meta"><div class="price">$8.50</div>
+                            <div style="display:flex;gap:8px;align-items:center">
+                                <select class="size-select" aria-label="Tamaño">
+                                    <option value="S" data-mult="1">S</option>
+                                    <option value="M" data-mult="1.35" selected>M</option>
+                                    <option value="L" data-mult="1.6">L</option>
+                                </select>
+                                <button class="add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza" data-tags="clasicas" data-base-price="9.9">
+                    <img src="https://www.sortirambnens.com/wp-content/uploads/2019/02/pizza-de-peperoni.jpg" alt="Pepperoni"/>
+                    <div class="info">
+                        <h3>Pepperoni</h3>
+                        <p>Clásica con abundante pepperoni crujiente y doble queso.</p>
+                        <div class="badges"><div class="badge">Top Ventas</div><div class="rating">★★★★☆</div></div>
+                        <div class="meta"><div class="price">$9.90</div>
+                            <div style="display:flex;gap:8px;align-items:center">
+                                <select class="size-select" aria-label="Tamaño">
+                                    <option value="S" data-mult="1">S</option>
+                                    <option value="M" data-mult="1.35" selected>M</option>
+                                    <option value="L" data-mult="1.6">L</option>
+                                </select>
+                                <button class="add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza" data-tags="clasicas">
+                    <img src="https://cdn.inoutdelivery.com/ppc.inoutdelivery.com/lg/1637777267758-TT-Hawaiana_PPC%20inout.jpg" alt="Hawaiana"/>
+                    <div class="info">
+                        <h3>Hawaiana</h3>
+                        <p>Jamón, piña y mozzarella — dulce y salado en equilibrio.</p>
+                        <div class="meta"><div class="price">$10.00</div><button class="add">Agregar</button></div>
+                    </div>
+                </div>
+
+                <div class="pizza" data-tags="especiales">
+                    <img src="https://www.allrecipes.com/thmb/qZ7LKGV1_RYDCgYGSgfMn40nmks=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/AR-24878-bbq-chicken-pizza-beauty-4x3-39cd80585ad04941914dca4bd82eae3d.jpg" alt="BBQ Pollo"/>
+                    <div class="info">
+                        <h3>BBQ Pollo</h3>
+                        <p>Pollo marinado, salsa BBQ, cebolla morada y cilantro.</p>
+                        <div class="meta"><div class="price">$11.50</div><button class="add">Agregar</button></div>
+                    </div>
+                </div>
+
+                <div class="pizza" data-tags="especiales">
+                    <img src="https://comedera.com/wp-content/uploads/sites/9/2022/04/Pizza-cuatro-quesos-shutterstock_1514858234.jpg" alt="Cuatro Quesos"/>
+                    <div class="info">
+                        <h3>Cuatro Quesos</h3>
+                        <p>Mozzarella, gorgonzola, parmesano y cheddar fundidos.</p>
+                        <div class="meta"><div class="price">$12.00</div><button class="add">Agregar</button></div>
+                    </div>
+                </div>
+
+                <div class="pizza" data-tags="vegetarianas">
+                    <img src="https://cdn.colombia.com/sdi/2023/02/09/celebre-el-dia-de-la-pizza-con-una-receta-deliciosa-y-vegetariana-1116994.jpg" alt="Vegetariana"/>
+                    <div class="info">
+                        <h3>Vegetariana</h3>
+                        <p>Berenjena, pimiento, champiñones, cebolla y rúcula.</p>
+                        <div class="meta"><div class="price">$10.50</div><button class="add">Agregar</button></div>
+                    </div>
+                </div>
+
+                <div class="pizza" data-tags="especiales">
+                    <img src="https://www.bekiacocina.com/images/cocina/0000/247-h.jpg" alt="Mediterránea"/>
+                    <div class="info">
+                        <h3>Mediterránea</h3>
+                        <p>Tomate seco, aceitunas, feta y orégano.</p>
+                        <div class="meta"><div class="price">$11.00</div><button class="add">Agregar</button></div>
+                    </div>
+                </div>
+
+                <div class="pizza" data-tags="clasicas">
+                    <img src="https://easyways.cl/storage/20210208143331pizza-napolitana.jpg" alt="Napolitana"/>
+                    <div class="info">
+                        <h3>Napolitana</h3>
+                        <p>Tomate, ajo, alcaparras y orégano tradicional.</p>
+                        <div class="meta"><div class="price">$9.00</div><button class="add">Agregar</button></div>
+                    </div>
+                </div>
+
+                <div class="pizza" data-tags="especiales">
+                    <img src="https://thumbs.dreamstime.com/b/deliciosa-pizza-de-setas-con-ingredientes-frescos-salsa-cremosa-costra-fina-hongos-la-tierra-aceite-trufa-gastronom%C3%ADa-perfecta-385017872.jpg" alt="Trufa y Champiñones"/>
+                    <div class="info">
+                        <h3>Trufa y Champiñones</h3>
+                        <p>Salsa cremosa, aceite de trufa y mezcla de hongos.</p>
+                        <div class="meta"><div class="price">$13.50</div><button class="add">Agregar</button></div>
+                    </div>
+                </div>
+
+                <div class="pizza" data-tags="vegetarianas">
+                    <img src="https://au.gozney.com/cdn/shop/articles/Caprese_Pizza_Feng_Chen_leopardcrust_-_Large_b45ed4e9-09f8-4bad-a6e9-f2391392a2a0.jpg?v=1743108706" alt="Caprese"/>
+                    <div class="info">
+                        <h3>Caprese</h3>
+                        <p>Tomate fresco, mozzarella di bufala y reducción de balsámico.</p>
+                        <div class="meta"><div class="price">$12.00</div><button class="add">Agregar</button></div>
+                    </div>
+                </div>
+
+                <div class="pizza" data-tags="especiales">
+                    <img src="https://static.bainet.es/clip/7dafd7d3-9390-4768-ae00-834dba312c7f_source-aspect-ratio_1600w_0.jpg" alt="Carbonara"/>
+                    <div class="info">
+                        <h3>Carbonara</h3>
+                        <p>Salsa cremosa, huevo, panceta y toque de pimienta negra.</p>
+                        <div class="meta"><div class="price">$12.50</div><button class="add">Agregar</button></div>
+                    </div>
+                </div>
+
+                <div class="pizza" data-tags="clasicas">
+                    <img src="https://recetinas.com/wp-content/uploads/2022/07/pizza-mexicana.jpg" alt="Mexicana"/>
+                    <div class="info">
+                        <h3>Mexicana</h3>
+                        <p>Carne sazonada, jalapeños, maíz y cilantro fresco.</p>
+                        <div class="meta"><div class="price">$11.00</div><button class="add">Agregar</button></div>
+                    </div>
+                </div>
+
+                <div class="pizza" data-tags="especiales">
+                    <img src="https://sivarious.com/wp-content/uploads/2023/04/Pizza-prosciutto.jpg" alt="Prosciutto & Rúcula"/>
+                    <div class="info">
+                        <h3>Prosciutto & Rúcula</h3>
+                        <p>Jamón crudo, rúcula fresca y lascas de parmesano.</p>
+                        <div class="meta"><div class="price">$13.00</div><button class="add">Agregar</button></div>
+                    </div>
+                </div>
+
+                <div class="pizza" data-tags="vegetarianas">
+                    <img src="https://www.bonella.com.ec/-/media/Project/Upfield/Brands/Rama/Rama-EC/Assets/Recipes/sync-img/0174e966-37d0-44ee-9ff2-035d9038799e.jpg?rev=5b53b329aa004f169295c9c9a7824a23" alt="Pesto"/>
+                    <div class="info">
+                        <h3>Pesto</h3>
+                        <p>Salsa pesto casera, tomate cherry y mozzarella.</p>
+                        <div class="meta"><div class="price">$11.50</div><button class="add">Agregar</button></div>
+                    </div>
+                </div>
+
+                <div class="pizza" data-tags="especiales">
+                    <img src="https://www.pequerecetas.com/wp-content/uploads/2023/06/pizza-frutti-di-mare-con-marisco.jpg" alt="Mariscos"/>
+                    <div class="info">
+                        <h3>Mariscos</h3>
+                        <p>Mezcla de mariscos, ajo, perejil y limón.</p>
+                        <div class="meta"><div class="price">$14.00</div><button class="add">Agregar</button></div>
+                    </div>
+                </div>
+
+                <div class="pizza" data-tags="clasicas">
+                    <img src="https://www.sabornamesa.com.br/media/k2/items/cache/d8133fe8b5933594698b20331fea7c64_XL.jpg" alt="Toscana"/>
+                    <div class="info">
+                        <h3>Toscana</h3>
+                        <p>Salchicha italiana, pimiento y una mezcla de quesos.</p>
+                        <div class="meta"><div class="price">$11.00</div><button class="add">Agregar</button></div>
+                    </div>
+                </div>
+
+                <div class="pizza" data-tags="especiales">
+                    <img src="https://receitason.com/wp-content/uploads/2023/04/pizza-de-atum-caseira.jpg" alt="Del Mar"/>
+                    <div class="info">
+                        <h3>Del Mar</h3>
+                        <p>Atún, alcaparras, aceitunas y cebolla.</p>
+                        <div class="meta"><div class="price">$12.50</div><button class="add">Agregar</button></div>
+                    </div>
+                </div>
+
+                <div class="pizza" data-tags="vegetarianas">
+                    <img src="https://cdn.apartmenttherapy.info/image/upload/f_jpg,q_auto:eco,c_fill,g_auto,w_1500,ar_4:3/k%2FPhoto%2FRecipes%2F2021-07-Most-Wanted-Ratatouille-Pizza%2F2021-07-07_ATK4981" alt="Ratatouille"/>
+                    <div class="info">
+                        <h3>Ratatouille</h3>
+                        <p>Estofado de verduras mediterráneas sobre base de tomate.</p>
+                        <div class="meta"><div class="price">$11.50</div><button class="add">Agregar</button></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <footer>
+            <div class="container">© 2026 Pizzería Roja — Hecho con amor y mucho queso</div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
